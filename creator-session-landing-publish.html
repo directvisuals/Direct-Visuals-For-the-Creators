@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en-NZ">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Content Shoot for Creators, Christchurch | Direct Visuals</title>
+<meta name="description" content="Setting up Creators like you with all the footage you need to fufill your content ideas — yours to edit and post. Weeks of content for creators, in one session. Book in Christchurch.">
+
+<!-- ============================================================
+     GOOGLE ADS LANDING PAGE — CREATOR RAW-ALBUM SHOOT
+     Direct Visuals · Christchurch NZ
+     ------------------------------------------------------------
+     TO GO LIVE, EDIT THESE (all marked >> EDIT << below):
+       1. Price (offer block)
+       2. Showreel / sample gallery URL
+       3. Real testimonials + creator handles
+       4. Form endpoint (Formspree / Make / Zapier webhook)
+       5. Google Ads conversion tracking snippet (before </head>)
+     ============================================================ -->
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Archivo:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+:root{
+  --bg:#0b0b0e;
+  --bg-soft:#141418;
+  --ink:#f4f1ea;
+  --ink-dim:#a09a8e;
+  --accent:#e0a24b;       /* golden hour */
+  --accent-deep:#c8852f;
+  --line:rgba(244,241,234,.10);
+  --display:'Fraunces',Georgia,serif;
+  --body:'Archivo',-apple-system,sans-serif;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  background:var(--bg);
+  color:var(--ink);
+  font-family:var(--body);
+  line-height:1.55;
+  -webkit-font-smoothing:antialiased;
+  overflow-x:hidden;
+}
+body::after{
+  content:"";position:fixed;inset:0;pointer-events:none;z-index:9999;
+  opacity:.04;mix-blend-mode:overlay;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='3'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+
+/* ---------- top bar ---------- */
+.bar{position:sticky;top:0;z-index:100;background:rgba(11,11,14,.78);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.bar-in{display:flex;align-items:center;justify-content:space-between;padding:16px 24px;max-width:1120px;margin:0 auto}
+.logo{font-family:var(--display);font-weight:600;font-size:1.25rem;letter-spacing:-.01em}
+.logo span{color:var(--accent)}
+.call-btn{display:inline-flex;align-items:center;gap:8px;font-weight:600;font-size:.95rem;background:var(--accent);color:#1a1206;padding:11px 18px;border-radius:50px;transition:transform .2s,background .2s}
+.call-btn:hover{background:#f0b768;transform:translateY(-1px)}
+.call-btn svg{width:16px;height:16px}
+
+/* ---------- hero ---------- */
+.hero{position:relative;padding:84px 0 72px;overflow:hidden}
+.hero::before{content:"";position:absolute;top:-30%;right:-10%;width:60vw;height:60vw;background:radial-gradient(circle,rgba(224,162,75,.18),transparent 65%);filter:blur(20px);pointer-events:none}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:.8rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);margin-bottom:24px}
+.eyebrow::before{content:"";width:28px;height:1px;background:var(--accent)}
+h1{font-family:var(--display);font-weight:600;font-size:clamp(2.6rem,7vw,5rem);line-height:1.02;letter-spacing:-.02em;margin-bottom:24px;max-width:15ch}
+h1 em{font-style:italic;color:var(--accent)}
+.lede{font-size:clamp(1.05rem,2.2vw,1.3rem);color:var(--ink-dim);max-width:50ch;margin-bottom:36px}
+.cta-row{display:flex;flex-wrap:wrap;gap:14px;align-items:center}
+.btn-primary{background:var(--accent);color:#1a1206;font-weight:700;font-size:1.05rem;padding:16px 30px;border-radius:50px;transition:transform .2s,box-shadow .2s;box-shadow:0 8px 30px rgba(224,162,75,.25)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 40px rgba(224,162,75,.35)}
+.btn-ghost{border:1px solid var(--line);color:var(--ink);font-weight:600;padding:16px 28px;border-radius:50px;transition:border-color .2s,background .2s}
+.btn-ghost:hover{border-color:var(--accent);background:rgba(224,162,75,.06)}
+
+/* ---------- sample gallery ---------- */
+.reel{margin-top:64px}
+.image-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.image-card{position:relative;border-radius:16px;overflow:hidden;border:1px solid var(--line);background:#0e0e12;min-height:420px;cursor:pointer;transition:transform .3s,border-color .3s}
+.image-card:hover{transform:translateY(-4px);border-color:rgba(224,162,75,.4)}
+.image-card img{width:100%;height:100%;object-fit:cover;display:block}
+
+/* ---------- trust strip ---------- */
+.strip{border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin-top:80px}
+.strip-in{display:flex;flex-wrap:wrap;gap:40px;justify-content:space-between;padding:32px 24px;max-width:1120px;margin:0 auto}
+.stat{flex:1;min-width:140px}
+.stat b{font-family:var(--display);font-size:2.2rem;display:block;line-height:1;color:var(--accent)}
+.stat span{font-size:.9rem;color:var(--ink-dim)}
+
+/* ---------- sections ---------- */
+section{padding:88px 0}
+.section-label{font-size:.8rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin-bottom:14px}
+h2{font-family:var(--display);font-weight:600;font-size:clamp(2rem,4.5vw,3rem);line-height:1.08;letter-spacing:-.02em;margin-bottom:18px;max-width:20ch}
+.sub{color:var(--ink-dim);max-width:54ch;font-size:1.08rem;margin-bottom:48px}
+
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px}
+.card{background:var(--bg-soft);border:1px solid var(--line);border-radius:14px;padding:30px;transition:transform .25s,border-color .25s}
+.card:hover{transform:translateY(-4px);border-color:rgba(224,162,75,.4)}
+.card .ic{font-family:var(--display);font-size:1.4rem;color:var(--accent);margin-bottom:14px}
+.card h3{font-size:1.2rem;margin-bottom:8px;font-weight:600}
+.card p{color:var(--ink-dim);font-size:.96rem}
+
+/* ---------- offer block ---------- */
+.offer{background:linear-gradient(160deg,#16130c,#0b0b0e)}
+.offer-card{max-width:620px;margin:0 auto;background:var(--bg-soft);border:1px solid rgba(224,162,75,.3);border-radius:20px;padding:44px;text-align:center;position:relative;overflow:hidden}
+.offer-card::before{content:"";position:absolute;top:-40%;left:50%;transform:translateX(-50%);width:80%;height:80%;background:radial-gradient(circle,rgba(224,162,75,.16),transparent 70%);pointer-events:none}
+.offer-tag{font-size:.8rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--accent)}
+.offer-price{font-family:var(--display);font-size:clamp(3rem,9vw,4.4rem);line-height:1;margin:14px 0 6px}
+.offer-price small{font-family:var(--body);font-size:1rem;color:var(--ink-dim);font-weight:500}
+.offer-card>p{color:var(--ink-dim);margin-bottom:26px}
+.incl{list-style:none;text-align:left;max-width:380px;margin:0 auto 30px}
+.incl li{display:flex;gap:12px;align-items:flex-start;margin-bottom:13px}
+.incl .tick{color:var(--accent);flex-shrink:0;margin-top:3px}
+
+/* ---------- process ---------- */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:24px;counter-reset:s}
+.step{position:relative;padding-top:18px}
+.step::before{counter-increment:s;content:"0" counter(s);font-family:var(--display);font-size:2.4rem;color:rgba(224,162,75,.35);display:block;margin-bottom:8px}
+.step h3{font-size:1.15rem;margin-bottom:6px}
+.step p{color:var(--ink-dim);font-size:.95rem}
+
+/* ---------- testimonials ---------- */
+.quotes{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px}
+.quote{background:var(--bg-soft);border:1px solid var(--line);border-radius:14px;padding:30px}
+.quote p{font-family:var(--display);font-size:1.15rem;line-height:1.4;margin-bottom:18px}
+.quote .who{font-size:.9rem;color:var(--ink-dim)}
+.quote .who b{color:var(--ink);font-weight:600;display:block}
+.stars{color:var(--accent);margin-bottom:14px;letter-spacing:3px}
+
+/* ---------- form ---------- */
+.lead{background:linear-gradient(160deg,#16130c,#0b0b0e);border-top:1px solid var(--line)}
+.lead-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
+.form{background:var(--bg-soft);border:1px solid var(--line);border-radius:18px;padding:34px}
+.field{margin-bottom:16px}
+.field label{display:block;font-size:.85rem;font-weight:600;margin-bottom:6px}
+.field input,.field textarea,.field select{width:100%;background:#0b0b0e;border:1px solid var(--line);border-radius:10px;padding:13px 15px;color:var(--ink);font-family:var(--body);font-size:1rem}
+.field input:focus,.field textarea:focus,.field select:focus{outline:none;border-color:var(--accent)}
+.field textarea{resize:vertical;min-height:90px}
+.submit{width:100%;background:var(--accent);color:#1a1206;font-weight:700;font-size:1.05rem;padding:16px;border:none;border-radius:10px;cursor:pointer;transition:background .2s,transform .2s}
+.submit:hover{background:#f0b768;transform:translateY(-1px)}
+.form-note{font-size:.82rem;color:var(--ink-dim);margin-top:14px;text-align:center}
+.lead-copy h2{margin-bottom:20px}
+.lead-list{list-style:none}
+.lead-list li{display:flex;gap:12px;align-items:flex-start;margin-bottom:16px;color:var(--ink-dim)}
+.lead-list li b{color:var(--ink)}
+.tick{color:var(--accent);flex-shrink:0;margin-top:3px}
+.thanks{display:none;text-align:center;padding:30px 10px}
+.thanks h3{font-family:var(--display);font-size:1.6rem;margin-bottom:10px}
+
+/* ---------- footer ---------- */
+footer{border-top:1px solid var(--line);padding:48px 0;text-align:center;color:var(--ink-dim);font-size:.9rem}
+footer .logo{justify-content:center;margin-bottom:14px;font-size:1.4rem}
+footer a{color:var(--accent)}
+.foot-contact{display:flex;flex-wrap:wrap;gap:24px;justify-content:center;margin:18px 0}
+
+/* ---------- reveal ---------- */
+.reveal{opacity:0;transform:translateY(24px);animation:rise .8s cubic-bezier(.2,.7,.3,1) forwards}
+@keyframes rise{to{opacity:1;transform:none}}
+.d1{animation-delay:.05s}.d2{animation-delay:.18s}.d3{animation-delay:.32s}.d4{animation-delay:.46s}
+
+@media(max-width:760px){
+  .lead-grid{grid-template-columns:1fr;gap:36px}
+  .image-grid{grid-template-columns:repeat(auto-fit,minmax(150px,1fr))}
+  .hero{padding:56px 0 48px}
+  section{padding:60px 0}
+  .offer-card{padding:32px 24px}
+  .bar .logo{font-size:1.1rem}
+}
+</style>
+</head>
+<body>
+
+<!-- ===== TOP BAR ===== -->
+<header class="bar">
+  <div class="bar-in">
+    <div class="logo">Direct<span>Visuals</span></div>
+    <a class="call-btn" href="tel:+64212145272">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+      021 214 5272
+    </a>
+  </div>
+</header>
+
+<!-- ===== HERO ===== -->
+<section class="hero">
+  <div class="wrap">
+    <div class="eyebrow reveal d1">Content Shoot for Creators · Christchurch</div>
+    <h1 class="reveal d2">90 minutes. A full album of raw footage. <em>Yours to edit.</em></h1>
+    <p class="lede reveal d3">Setting up creators like you with all the footage they need to fulfil their content ideas.</p>
+    <div class="cta-row reveal d4">
+      <a class="btn-primary" href="#book">Book your session</a>
+      <a class="btn-ghost" href="#offer">See what's included</a>
+    </div>
+
+    <!-- ===== SAMPLE GALLERY ===== -->
+    <div class="reel reveal d4">
+      <div class="image-grid">
+        <div class="image-card">
+          <img src="IMG_8122.JPG" alt="Creator content sample 1" loading="lazy">
+        </div>
+        <div class="image-card">
+          <img src="IMG_8695.JPG" alt="Creator content sample 2" loading="lazy">
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== TRUST STRIP ===== -->
+<div class="strip">
+  <div class="strip-in">
+    <div class="stat"><b>90 min</b><span>One session — multiple looks, setups and angles</span></div>
+    <div class="stat"><b>100%</b><span>Raw files delivered — you own every frame</span></div>
+    <div class="stat"><b>Weeks</b><span>Of posts &amp; content from a single shoot</span></div>
+  </div>
+</div>
+
+<!-- ===== WHY THIS WORKS ===== -->
+<section>
+  <div class="wrap">
+    <div class="section-label">Built for creators</div>
+    <h2>You're the editor. I just hand you the goldmine.</h2>
+    <p class="sub">If you already know your style and love editing your own content, you don't need someone else's polish — you need great raw material to work with. That's exactly what this is.</p>
+    <div class="cards">
+      <div class="card"><div class="ic">◷</div><h3>90-Minute Session</h3><p>A fast, focused shoot designed to capture as many usable looks and angles as possible — clips and stills both.</p></div>
+      <div class="card"><div class="ic">▤</div><h3>Your Raw Album</h3><p>Every usable file delivered as a private downloadable album. Take the lot — nothing held back.</p></div>
+      <div class="card"><div class="ic">◇</div><h3>Total Ownership</h3><p>The files are yours to edit, repost and reuse however you like. No licensing, no usage limits.</p></div>
+      <div class="card"><div class="ic">▷</div><h3>Content for Weeks</h3><p>Enough raw material to batch out reels, posts and stories long after the session ends.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== OFFER BLOCK  >> EDIT: set your price << ===== -->
+<section class="offer" id="offer">
+  <div class="wrap">
+    <div class="offer-card">
+      <div class="offer-tag">The Creator Session</div>
+      <div class="offer-price">From $399 <small>incl. GST</small></div>
+      <p>One 90-minute shoot · full raw album delivered</p>
+      <ul class="incl">
+        <li><span class="tick">✓</span> 90-minute shoot at a location that suits your content</li>
+        <li><span class="tick">✓</span> Multiple looks, setups and angles in one session</li>
+        <li><span class="tick">✓</span> Every usable file — video clips and stills</li>
+        <li><span class="tick">✓</span> Private downloadable album, delivered within 5 business days</li>
+        <li><span class="tick">✓</span> Full ownership — edit and post however you like</li>
+      </ul>
+      <a class="btn-primary" href="#book">Book your session</a>
+    </div>
+  </div>
+</section>
+
+<!-- ===== PROCESS ===== -->
+<section style="background:var(--bg-soft)">
+  <div class="wrap">
+    <div class="section-label">How it works</div>
+    <h2>From booking to a full album in four steps.</h2>
+    <p class="sub">Quick, simple and built around you doing the creating.</p>
+    <div class="steps">
+      <div class="step"><h3>Book it</h3><p>Pick a date and tell me the kind of content you're after.</p></div>
+      <div class="step"><h3>90-min shoot</h3><p>We move fast through your looks — I capture, you bring the energy.</p></div>
+      <div class="step"><h3>Get your album</h3><p>Every raw file lands in a private gallery, ready to download.</p></div>
+      <div class="step"><h3>Edit &amp; post</h3><p>Cut it your way and feed your feed for weeks.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== TESTIMONIALS  >> EDIT: swap in real creator quotes + handles << ===== -->
+<section>
+  <div class="wrap">
+    <div class="section-label">What creators say</div>
+    <h2>One shoot. A content bank that keeps giving.</h2>
+    <p class="sub" style="margin-bottom:40px">Replace these with real quotes from creators you've shot — handles and all. They convert harder than anything else here.</p>
+    <div class="quotes">
+      <div class="quote"><div class="stars">★★★★★</div><p>“Got more than a month of content out of 90 minutes. Editing it myself was the best part.”</p><div class="who"><b>[ Creator name ]</b>[ @handle ]</div></div>
+      <div class="quote"><div class="stars">★★★★★</div><p>“Finally footage that looks pro but I still get to make it mine.”</p><div class="who"><b>[ Creator name ]</b>[ @handle ]</div></div>
+      <div class="quote"><div class="stars">★★★★★</div><p>“Fast, easy, and I owned everything the same week. Booked my next one already.”</p><div class="who"><b>[ Creator name ]</b>[ @handle ]</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== BOOKING FORM ===== -->
+<section class="lead" id="book">
+  <div class="wrap">
+    <div class="lead-grid">
+      <div class="lead-copy">
+        <div class="section-label">Book your session</div>
+        <h2>Lock in your shoot.</h2>
+        <ul class="lead-list">
+          <li><span class="tick">✓</span><div><b>Quick reply</b> — usually within one business day.</div></li>
+          <li><span class="tick">✓</span><div><b>Christchurch local</b> — flexible on location to suit your content.</div></li>
+          <li><span class="tick">✓</span><div><b>Prefer to talk?</b> Call <a href="tel:+64212145272" style="color:var(--accent)">021 214 5272</a> or email <a href="mailto:anton@directvisuals.co.nz" style="color:var(--accent)">anton@directvisuals.co.nz</a>.</div></li>
+        </ul>
+      </div>
+
+      <div class="form">
+        <!-- >> EDIT: replace action with your Formspree / Make / Zapier endpoint << -->
+        <form id="leadForm" action="https://formspree.io/f/your-form-id" method="POST">
+          <div class="field"><label>Name</label><input type="text" name="name" required></div>
+          <div class="field"><label>Email</label><input type="email" name="email" required></div>
+          <div class="field"><label>Instagram / TikTok handle</label><input type="text" name="handle" placeholder="@yourhandle"></div>
+          <div class="field"><label>What kind of content do you make?</label>
+            <select name="niche">
+              <option>Lifestyle / personal brand</option>
+              <option>Fitness / wellness</option>
+              <option>Fashion / beauty</option>
+              <option>Food / hospitality</option>
+              <option>Business / coaching</option>
+              <option>Other</option>
+            </select>
+          </div>
+          <div class="field"><label>Anything I should know?</label><textarea name="message" placeholder="Looks you want, ideal dates, location ideas..."></textarea></div>
+          <button type="submit" class="submit">Request my session →</button>
+          <p class="form-note">Usually replies same day. No spam, ever.</p>
+        </form>
+        <div class="thanks" id="thanks">
+          <h3>Got it — thanks!</h3>
+          <p>I'll be in touch within one business day to lock in your date. Need it sooner? Call <a href="tel:+64212145272" style="color:var(--accent)">021 214 5272</a>.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer>
+  <div class="wrap">
+    <div class="logo">Direct<span>Visuals</span></div>
+    <div class="foot-contact">
+      <a href="tel:+64212145272">021 214 5272</a>
+      <a href="mailto:anton@directvisuals.co.nz">anton@directvisuals.co.nz</a>
+      <a href="https://www.directvisuals.co.nz">directvisuals.co.nz</a>
+    </div>
+    <div>Content shoots for creators · Christchurch, New Zealand</div>
+  </div>
+</footer>
+
+<script>
+document.getElementById('leadForm').addEventListener('submit', function(e){
+  if (this.action.includes('YOUR_ID')) {
+    e.preventDefault();
+    this.style.display='none';
+    document.getElementById('thanks').style.display='block';
+  }
+});
+</script>
+</body>
+</html>
